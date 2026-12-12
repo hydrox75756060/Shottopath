@@ -1,0 +1,6 @@
+{
+  "name": "Shottopath",
+  "description": "Discover amazing products at great prices. Shop now and enjoy fast delivery across Bangladesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
