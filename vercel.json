@@ -1,7 +1,7 @@
 {
-  "buildCommand": "pnpm install && pnpm build:prod",
+  "buildCommand": "npm run build:prod",
   "outputDirectory": "dist",
-  "installCommand": "pnpm install",
+  "installCommand": "npm install",
   "framework": "vite",
   "rewrites": [
     {

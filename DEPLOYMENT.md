@@ -21,7 +21,7 @@ A modern, full-featured e-commerce platform built with React, TypeScript, Tailwi
 Before deploying, make sure you have:
 
 - Node.js 18+ installed
-- pnpm package manager (`npm install -g pnpm`)
+- npm package manager (included with Node.js)
 - A Supabase account and project
 - (Optional) Resend account for email functionality
 
@@ -35,7 +35,7 @@ Before deploying, make sure you have:
 
 2. **Install dependencies**:
    ```bash
-   pnpm install
+   npm install
    ```
 
 3. **Set up environment variables**:
@@ -55,7 +55,7 @@ Before deploying, make sure you have:
 
 5. **Run locally**:
    ```bash
-   pnpm dev
+   npm run dev
    ```
 
 ## 🌐 Deployment to Vercel
@@ -118,7 +118,7 @@ Before deploying, make sure you have:
 
 The project uses the following build configuration (defined in `vercel.json`):
 
-- **Build Command**: `pnpm install && pnpm build:prod`
+- **Build Command**: `npm run build:prod`
 - **Output Directory**: `dist`
 - **Framework**: Vite
 - **Node Version**: 18.x
